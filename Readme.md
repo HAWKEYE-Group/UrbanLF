@@ -38,7 +38,7 @@ Among the 400 scenarios corresponding to 400 samples, 250 of them are from Urban
 | -----------------| -------| ---------------- | ----------------------- | ---------------- | ------------------ |---------------| -------|
 | UrbanLF-Syn-Video| Blender| [-11.19, 12.68]  | (0, 78.05]              | 9×9              |  640×480           |31             | sub-aperture images, depth maps, disparity maps, optical flow maps and label annotations of all 81 views across all 31 frames. |
 
-Among the 31 light field frames in each video sequence, the 16th frame is identical to static light field image in UrbanLF-Syn-Big.
+Among the 31 light field frames in each video sequence, the 16th frame is identical to light field in UrbanLF-Syn-Big.
 
 <br/>
 
