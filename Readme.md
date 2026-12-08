@@ -184,7 +184,7 @@ In conjunction with the workshop on Light Fields for Computer Vision LFNAT, we h
 
 
 # News & Updates
-- Dec 8, 2026: Upload UrbanLF-Syn-Video on the basis of UrbanLF-Syn-Big that contains light field video sequences.
+- Dec 8, 2026: Upload UrbanLF-Syn-Video dataset on the basis of UrbanLF-Syn-Big that contains light field video sequences.
 - Feb 27, 2024: Upload UrbanLF-Multiscale-Baseline-Dataset on the basis of UrbanLF-Syn that contains large disparity as well as small disparity samples.
 - Jun 20, 2023: Update Light Field Depth Estimation Challenge Result of 2023 LFNAT CVPR Workshop Based on UrbanLF-Syn dataset.
 - Jan 20, 2023: Non-Lambertian-LF dataset for non-Lambertian light field depth estimation is available.
