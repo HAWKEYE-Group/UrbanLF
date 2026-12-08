@@ -29,6 +29,19 @@ Among the 400 scenarios corresponding to 400 samples, 250 of them are from Urban
 
 <br/>
 
+## UrbanLF-Syn-Video
+
+**UrbanLF-Syn-Video** is a high-quality and challenging urban scene light field video dataset that consists of **synthetic light field video sequences, each containing 31 light field frames**. It is created by Blender on the basis of UrbanLF-Syn-Big.
+
+
+| Type             | Device | Disparity Range  | Optical Flow Range      | Angle Resolution | Spatial Resolution |Sequence Length| Element|
+| -----------------| -------| ---------------- | ----------------------- | ---------------- | ------------------ |---------------| -------|
+| UrbanLF-Syn-Video| Blender| [-11.19, 12.68]  | (0, 78.05]              | 9×9              |  640×480           |31             | sub-aperture images, depth maps, disparity maps, optical flow maps and label annotations of all 81 views across all 31 frames. |
+
+Among the 31 light field frames in each video sequence, the 16th frame is identical to static light field image in UrbanLF-Syn-Big.
+
+<br/>
+
 ## Non-Lambertian-LF
 
 **Non-Lambertian-LF** is a synthetic light field depth estimation dataset focused on non-Lambertian objects. It is available at [here](<https://github.com/ZhenglongCui/Non-Lambertian-Light-Field/tree/main>).
@@ -75,16 +88,19 @@ There are 14 classes for evaluation and their definitions are shown in the table
 | UrbanLF-Syn        | RGB, video, RGB-D, light field semantic segmentation | 172   | 28   | 50   |
 | UrbanLF-Syn-Big    | RGB, video, RGB-D, light field semantic segmentation | 280   | 40   | 80   |
 | UrbanLF-Syn-Small  | RGB, video, RGB-D, light field semantic segmentation | 280   | 40   | 80   |
+| UrbanLF-Syn-Video  | RGB, video, RGB-D, light field, light field video semantic segmentation | 280   | 40   | 80   |
 
 ### Data Link
 
 UrbanLF-Real and UrbanLF-Syn are publicly available in [Baiduyun](https://pan.baidu.com/s/1r0ZVhQoYb3coL7IHu98PfQ) (key: 6ew2) and [Google](https://drive.google.com/drive/folders/1ke8kLYmEE1Lt7vVjw-y7_vWoCh0wkpEM?usp=sharing). <br/>
 UrbanLF-Syn-Big is publicly available in [Baiduyun](https://pan.baidu.com/s/1rqcS02kaO4i5gXCle-UAjw?pwd=ekw1) (key: ekw1) and [Google](https://drive.google.com/drive/folders/1qJTat8pyO5bHwhnqvq-zlmPw9-M0npWK?usp=sharing). <br/>
 UrbanLF-Syn-Small is publicly available in [Baiduyun](https://pan.baidu.com/s/1JH0gTwbfXM0Etv0DR5H91A?pwd=0cp1) (key: 0cp1) and [Google](https://drive.google.com/drive/folders/136uwBgbM5HeKnRKYvYpozaslumPa0jtz?usp=drive_link). <br/>
+UrbanLF-Syn-Video is publicly available in [Baiduyun](https://pan.baidu.com/s/1hvs4cItnFnqDqeMECq1WPg?pwd=3sbh) (key: 3sbh).  <br/>
 
 ### Note
 
-**The metrics (mIoU, mAcc, Acc) are calculated only in full resolution of central view image.**
+**The metrics (mIoU, mAcc, Acc) are calculated only in full resolution of central view image.**  <br/>
+**Due to the large size of UrbanLF-Syn-Video dataset, the current release of training set provides only 3×3 views for each light field frame, while the complete 9×9 views will be available in a future release. For urgent research needs, please contact congrx@buaa.edu.cn.**  <br/>
 
 <br/>
 
@@ -168,6 +184,7 @@ In conjunction with the workshop on Light Fields for Computer Vision LFNAT, we h
 
 
 # News & Updates
+- Dec 8, 2026: Upload UrbanLF-Syn-Video on the basis of UrbanLF-Syn-Big that contains light field video sequences.
 - Feb 27, 2024: Upload UrbanLF-Multiscale-Baseline-Dataset on the basis of UrbanLF-Syn that contains large disparity as well as small disparity samples.
 - Jun 20, 2023: Update Light Field Depth Estimation Challenge Result of 2023 LFNAT CVPR Workshop Based on UrbanLF-Syn dataset.
 - Jan 20, 2023: Non-Lambertian-LF dataset for non-Lambertian light field depth estimation is available.
